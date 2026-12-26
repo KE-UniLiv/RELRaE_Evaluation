@@ -1,0 +1,2354 @@
+2026-12-23T10:58:46.496479+00:00 Ruleset relrae_components/rules/SXPF_General_1_0.yaml succesfully loaded
+XsdAttribute
+2026-12-23T10:58:46.496541+00:00 --> version
+2026-12-23T10:58:46.496548+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.496566+00:00 version is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.500278+00:00 --> XsdComplexType
+2026-12-23T10:58:46.500286+00:00 --> SampleSet
+2026-12-23T10:58:46.500290+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.500293+00:00 SampleSet is linked to {}
+2026-12-23T10:58:46.501103+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.501110+00:00 SampleSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.502058+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.502078+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.502080+00:00 SampleSet is linked to {'child': XsdElement(ref='Sample', occurs=[1, None])}
+2026-12-23T10:58:46.503037+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.503045+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.503056+00:00 --> XsdComplexType
+2026-12-23T10:58:46.503058+00:00 --> ExperimentStepSet
+2026-12-23T10:58:46.503061+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.503063+00:00 ExperimentStepSet is linked to {}
+2026-12-23T10:58:46.503995+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.504001+00:00 ExperimentStepSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.504969+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.504983+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.504985+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='Template', occurs=[0, None])}
+2026-12-23T10:58:46.505942+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='ExperimentStep', occurs=[1, None])}
+2026-12-23T10:58:46.507001+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.507009+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.507020+00:00 --> XsdComplexType
+2026-12-23T10:58:46.507022+00:00 --> AuditTrailEntrySet
+2026-12-23T10:58:46.507024+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.507026+00:00 AuditTrailEntrySet is linked to {}
+2026-12-23T10:58:46.508036+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.508040+00:00 AuditTrailEntrySet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.509169+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.509183+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.509185+00:00 AuditTrailEntrySet is linked to {'child': XsdElement(ref='AuditTrailEntry', occurs=[0, None])}
+2026-12-23T10:58:46.510297+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.510305+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.510312+00:00 --> XsdComplexType
+2026-12-23T10:58:46.510314+00:00 --> SignatureSet
+2026-12-23T10:58:46.510316+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.510317+00:00 SignatureSet is linked to {}
+2026-12-23T10:58:46.511397+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.511402+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.511412+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.511414+00:00 SignatureSet is linked to {'child': XsdElement(ref='Signature', occurs=[1, None])}
+2026-12-23T10:58:46.512551+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.512558+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.512572+00:00 --> id
+2026-12-23T10:58:46.512576+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.512590+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.513967+00:00 --> XsdComplexType
+2026-12-23T10:58:46.513972+00:00 --> Sample
+2026-12-23T10:58:46.513975+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.513977+00:00 Sample is linked to {}
+2026-12-23T10:58:46.515158+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.515163+00:00 Sample is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.516477+00:00 Sample is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.517764+00:00 Sample is linked to {'attribute': XsdAttribute(name='sampleID')}
+2026-12-23T10:58:46.519683+00:00 Sample is linked to {'attribute': XsdAttribute(name='barcode')}
+2026-12-23T10:58:46.521038+00:00 Sample is linked to {'attribute': XsdAttribute(name='comment')}
+2026-12-23T10:58:46.522403+00:00 Sample is linked to {'attribute': XsdAttribute(name='derived')}
+2026-12-23T10:58:46.523820+00:00 Sample is linked to {'attribute': XsdAttribute(name='containerType')}
+2026-12-23T10:58:46.525276+00:00 Sample is linked to {'attribute': XsdAttribute(name='containerID')}
+2026-12-23T10:58:46.526801+00:00 Sample is linked to {'attribute': XsdAttribute(name='locationInContainer')}
+2026-12-23T10:58:46.528342+00:00 Sample is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:46.529922+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.529993+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.529996+00:00 Sample is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:46.531675+00:00 Sample is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.533356+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.533365+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.533382+00:00 --> id
+2026-12-23T10:58:46.533386+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.533389+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.535172+00:00 --> XsdComplexType
+2026-12-23T10:58:46.535177+00:00 --> Template
+2026-12-23T10:58:46.535180+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.535183+00:00 Template is linked to {}
+2026-12-23T10:58:46.536884+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.536890+00:00 Template is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.538642+00:00 Template is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.540367+00:00 Template is linked to {'attribute': XsdAttribute(name='templateID')}
+2026-12-23T10:58:46.542984+00:00 Template is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:46.558108+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.558136+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.558138+00:00 Template is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:46.560051+00:00 Template is linked to {'child': XsdElement(ref='Technique', occurs=[0, 1])}
+2026-12-23T10:58:46.561858+00:00 Template is linked to {'child': XsdElement(ref='Infrastructure', occurs=[0, 1])}
+2026-12-23T10:58:46.563736+00:00 Template is linked to {'child': XsdElement(ref='Method', occurs=[0, 1])}
+2026-12-23T10:58:46.565634+00:00 Template is linked to {'child': XsdElement(ref='Result', occurs=[0, None])}
+2026-12-23T10:58:46.567543+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.567553+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.567564+00:00 --> XsdComplexType
+2026-12-23T10:58:46.567565+00:00 --> ExperimentStep
+2026-12-23T10:58:46.567568+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.567570+00:00 ExperimentStep is linked to {}
+2026-12-23T10:58:46.569510+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.569517+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.571496+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.573469+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='experimentStepID')}
+2026-12-23T10:58:46.575522+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='templateUsed')}
+2026-12-23T10:58:46.578343+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='comment')}
+2026-12-23T10:58:46.580453+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:46.582602+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.582622+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.582625+00:00 ExperimentStep is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:46.584675+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Technique', occurs=[0, 1])}
+2026-12-23T10:58:46.586808+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Infrastructure', occurs=[0, 1])}
+2026-12-23T10:58:46.588916+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Method', occurs=[0, 1])}
+2026-12-23T10:58:46.591002+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Result', occurs=[0, None])}
+2026-12-23T10:58:46.593201+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.593210+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.593228+00:00 --> id
+2026-12-23T10:58:46.593233+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.593235+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.595509+00:00 --> XsdComplexType
+2026-12-23T10:58:46.595515+00:00 --> AuditTrailEntry
+2026-12-23T10:58:46.595519+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.595522+00:00 AuditTrailEntry is linked to {}
+2026-12-23T10:58:46.597716+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.597723+00:00 AuditTrailEntry is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.601018+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.601038+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.601041+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Author', occurs=[1, 1])}
+2026-12-23T10:58:46.603289+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Software', occurs=[0, 1])}
+2026-12-23T10:58:46.605473+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Diff', occurs=[0, None])}
+2026-12-23T10:58:46.607850+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.607861+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:46.607863+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Timestamp', occurs=[1, 1])}
+2026-12-23T10:58:46.610167+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Action', occurs=[1, 1])}
+2026-12-23T10:58:46.612584+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Reason', occurs=[0, 1])}
+2026-12-23T10:58:46.615073+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Comment', occurs=[0, 1])}
+2026-12-23T10:58:46.617559+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Reference', occurs=[0, None])}
+XsdElement
+2026-12-23T10:58:46.620108+00:00 --> XsdComplexType
+2026-12-23T10:58:46.620113+00:00 --> Signature
+2026-12-23T10:58:46.620117+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.620119+00:00 Signature is linked to {}
+2026-12-23T10:58:46.623580+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.623587+00:00 Signature is linked to {'attribute': XsdAttribute(name='Id')}
+2026-12-23T10:58:46.626170+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.626189+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.626192+00:00 Signature is linked to {'child': XsdElement(ref='ds:SignedInfo', occurs=[1, 1])}
+2026-12-23T10:58:46.628632+00:00 Signature is linked to {'child': XsdElement(ref='ds:SignatureValue', occurs=[1, 1])}
+2026-12-23T10:58:46.631325+00:00 Signature is linked to {'child': XsdElement(ref='ds:KeyInfo', occurs=[0, 1])}
+2026-12-23T10:58:46.633960+00:00 Signature is linked to {'child': XsdElement(ref='ds:Object', occurs=[0, None])}
+2026-12-23T10:58:46.636695+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.636705+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.636729+00:00 --> id
+2026-12-23T10:58:46.636734+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.636737+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.639544+00:00 --> name
+2026-12-23T10:58:46.639552+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.639569+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.642395+00:00 --> sampleID
+2026-12-23T10:58:46.642403+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:46.642436+00:00 --> barcode
+2026-12-23T10:58:46.642439+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.642449+00:00 barcode is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.645177+00:00 --> comment
+2026-12-23T10:58:46.645184+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.645196+00:00 comment is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.649232+00:00 --> derived
+2026-12-23T10:58:46.649240+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.649252+00:00 derived is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.651960+00:00 --> containerType
+2026-12-23T10:58:46.651967+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.651978+00:00 containerType is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.654890+00:00 --> containerID
+2026-12-23T10:58:46.654899+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.654911+00:00 containerID is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.657656+00:00 --> locationInContainer
+2026-12-23T10:58:46.657663+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.657725+00:00 locationInContainer is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.660513+00:00 --> sourceDataLocation
+2026-12-23T10:58:46.660520+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.660531+00:00 sourceDataLocation is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.663459+00:00 --> XsdComplexType
+2026-12-23T10:58:46.663467+00:00 --> TagSet
+2026-12-23T10:58:46.663471+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.663473+00:00 TagSet is linked to {}
+2026-12-23T10:58:46.666385+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.666392+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.666407+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.666409+00:00 TagSet is linked to {'child': XsdElement(ref='Tag', occurs=[0, None])}
+2026-12-23T10:58:46.670541+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.670550+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.670559+00:00 --> XsdComplexType
+2026-12-23T10:58:46.670561+00:00 --> Category
+2026-12-23T10:58:46.670564+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.670566+00:00 Category is linked to {}
+2026-12-23T10:58:46.673370+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.673376+00:00 Category is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.676338+00:00 Category is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.679300+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.679320+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.679323+00:00 Category is linked to {'child': XsdElement(ref='Parameter', occurs=[0, None])}
+2026-12-23T10:58:46.682514+00:00 Category is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, None])}
+2026-12-23T10:58:46.685664+00:00 Category is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.688739+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.688750+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.688774+00:00 --> id
+2026-12-23T10:58:46.688779+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.688782+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.691931+00:00 --> name
+2026-12-23T10:58:46.691939+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.691942+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.696246+00:00 --> experimentStepID
+2026-12-23T10:58:46.696259+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.696288+00:00 experimentStepID is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.699600+00:00 --> templateUsed
+2026-12-23T10:58:46.699609+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:46.699617+00:00 --> comment
+2026-12-23T10:58:46.699620+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.699633+00:00 comment is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.702749+00:00 --> sourceDataLocation
+2026-12-23T10:58:46.702756+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.702760+00:00 sourceDataLocation is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.705811+00:00 --> XsdComplexType
+2026-12-23T10:58:46.705817+00:00 --> TagSet
+2026-12-23T10:58:46.705820+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.705822+00:00 TagSet is linked to {}
+2026-12-23T10:58:46.708851+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.708857+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.708871+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.708873+00:00 TagSet is linked to {'child': XsdElement(ref='Tag', occurs=[0, None])}
+2026-12-23T10:58:46.711852+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.711864+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.711875+00:00 --> XsdComplexType
+2026-12-23T10:58:46.711878+00:00 --> Technique
+2026-12-23T10:58:46.711882+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.711884+00:00 Technique is linked to {}
+2026-12-23T10:58:46.714980+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.714988+00:00 Technique is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.719166+00:00 Technique is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.722246+00:00 Technique is linked to {'attribute': XsdAttribute(name='uri')}
+2026-12-23T10:58:46.725290+00:00 Technique is linked to {'attribute': XsdAttribute(name='sha256')}
+2026-12-23T10:58:46.728324+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.728340+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.728344+00:00 Technique is linked to {'child': XsdElement(ref='Extension', occurs=[0, None])}
+2026-12-23T10:58:46.731692+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.731707+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.731719+00:00 --> XsdComplexType
+2026-12-23T10:58:46.731721+00:00 --> Infrastructure
+2026-12-23T10:58:46.731724+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.731726+00:00 Infrastructure is linked to {}
+2026-12-23T10:58:46.735007+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.735015+00:00 Infrastructure is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.739612+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.739633+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.739636+00:00 Infrastructure is linked to {'child': XsdElement(ref='SampleReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.742880+00:00 Infrastructure is linked to {'child': XsdElement(ref='ParentDataPointReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.746115+00:00 Infrastructure is linked to {'child': XsdElement(ref='ExperimentDataReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.749585+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.749596+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:46.749598+00:00 Infrastructure is linked to {'child': XsdElement(ref='Timestamp', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:46.752994+00:00 --> XsdComplexType
+2026-12-23T10:58:46.752999+00:00 --> Method
+2026-12-23T10:58:46.753002+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.753005+00:00 Method is linked to {}
+2026-12-23T10:58:46.756353+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.756360+00:00 Method is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.760856+00:00 Method is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.764398+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.764430+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.764433+00:00 Method is linked to {'child': XsdElement(ref='Author', occurs=[0, 1])}
+2026-12-23T10:58:46.767982+00:00 Method is linked to {'child': XsdElement(ref='Device', occurs=[0, 1])}
+2026-12-23T10:58:46.771509+00:00 Method is linked to {'child': XsdElement(ref='Software', occurs=[0, 1])}
+2026-12-23T10:58:46.774983+00:00 Method is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.778534+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.778547+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.778560+00:00 --> XsdComplexType
+2026-12-23T10:58:46.778562+00:00 --> Result
+2026-12-23T10:58:46.778568+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.778570+00:00 Result is linked to {}
+2026-12-23T10:58:46.783353+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.783362+00:00 Result is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.786967+00:00 Result is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.790473+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.790491+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.790493+00:00 Result is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, 1])}
+2026-12-23T10:58:46.794090+00:00 Result is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.797735+00:00 Result is linked to {'child': XsdElement(ref='ExperimentStepSet', occurs=[0, 1])}
+2026-12-23T10:58:46.801481+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.801492+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.801513+00:00 --> id
+2026-12-23T10:58:46.801518+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.801521+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.806502+00:00 --> name
+2026-12-23T10:58:46.806510+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.806514+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.825348+00:00 --> templateID
+2026-12-23T10:58:46.825407+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:46.825416+00:00 --> sourceDataLocation
+2026-12-23T10:58:46.825419+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.825422+00:00 sourceDataLocation is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.829220+00:00 --> XsdComplexType
+2026-12-23T10:58:46.829226+00:00 --> TagSet
+2026-12-23T10:58:46.829229+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.829231+00:00 TagSet is linked to {}
+2026-12-23T10:58:46.832837+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.832843+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.832858+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.832860+00:00 TagSet is linked to {'child': XsdElement(ref='Tag', occurs=[0, None])}
+2026-12-23T10:58:46.836527+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.836537+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.836548+00:00 --> XsdComplexType
+2026-12-23T10:58:46.836550+00:00 --> Technique
+2026-12-23T10:58:46.836553+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.836555+00:00 Technique is linked to {}
+2026-12-23T10:58:46.840925+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.840933+00:00 Technique is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.844487+00:00 Technique is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.848041+00:00 Technique is linked to {'attribute': XsdAttribute(name='uri')}
+2026-12-23T10:58:46.851627+00:00 Technique is linked to {'attribute': XsdAttribute(name='sha256')}
+2026-12-23T10:58:46.855270+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.855289+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.855292+00:00 Technique is linked to {'child': XsdElement(ref='Extension', occurs=[0, None])}
+2026-12-23T10:58:46.858898+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.858907+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.858916+00:00 --> XsdComplexType
+2026-12-23T10:58:46.858918+00:00 --> Infrastructure
+2026-12-23T10:58:46.858921+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.858922+00:00 Infrastructure is linked to {}
+2026-12-23T10:58:46.863348+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.863353+00:00 Infrastructure is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.866818+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.866834+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.866837+00:00 Infrastructure is linked to {'child': XsdElement(ref='SampleReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.870485+00:00 Infrastructure is linked to {'child': XsdElement(ref='ParentDataPointReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.874054+00:00 Infrastructure is linked to {'child': XsdElement(ref='ExperimentDataReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:46.877665+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.877675+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:46.877678+00:00 Infrastructure is linked to {'child': XsdElement(ref='Timestamp', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:46.881265+00:00 --> XsdComplexType
+2026-12-23T10:58:46.881270+00:00 --> Method
+2026-12-23T10:58:46.881273+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.881275+00:00 Method is linked to {}
+2026-12-23T10:58:46.885743+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.885750+00:00 Method is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.889457+00:00 Method is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.893080+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.893101+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.893103+00:00 Method is linked to {'child': XsdElement(ref='Author', occurs=[0, 1])}
+2026-12-23T10:58:46.896630+00:00 Method is linked to {'child': XsdElement(ref='Device', occurs=[0, 1])}
+2026-12-23T10:58:46.900131+00:00 Method is linked to {'child': XsdElement(ref='Software', occurs=[0, 1])}
+2026-12-23T10:58:46.905120+00:00 Method is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.908769+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.908781+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:46.908791+00:00 --> XsdComplexType
+2026-12-23T10:58:46.908793+00:00 --> Result
+2026-12-23T10:58:46.908796+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.908798+00:00 Result is linked to {}
+2026-12-23T10:58:46.912211+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.912217+00:00 Result is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:46.915799+00:00 Result is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:46.919344+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.919362+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.919365+00:00 Result is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, 1])}
+2026-12-23T10:58:46.922939+00:00 Result is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:46.927556+00:00 Result is linked to {'child': XsdElement(ref='ExperimentStepSet', occurs=[0, 1])}
+2026-12-23T10:58:46.931121+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.931130+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:46.931151+00:00 --> id
+2026-12-23T10:58:46.931156+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.931158+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:46.934783+00:00 --> name
+2026-12-23T10:58:46.934791+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:46.934808+00:00 name is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:46.938569+00:00 --> XsdComplexType
+2026-12-23T10:58:46.938577+00:00 --> Author
+2026-12-23T10:58:46.938580+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.938582+00:00 Author is linked to {}
+2026-12-23T10:58:46.942175+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.942181+00:00 Author is linked to {'attribute': XsdAttribute(name='userType')}
+2026-12-23T10:58:46.945892+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.945911+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.945918+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.945923+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:46.945925+00:00 Author is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:46.950627+00:00 Author is linked to {'child': XsdElement(ref='Affiliation', occurs=[0, 1])}
+2026-12-23T10:58:46.954449+00:00 Author is linked to {'child': XsdElement(ref='Role', occurs=[0, 1])}
+2026-12-23T10:58:46.958418+00:00 Author is linked to {'child': XsdElement(ref='Email', occurs=[0, 1])}
+2026-12-23T10:58:46.962246+00:00 Author is linked to {'child': XsdElement(ref='Phone', occurs=[0, 1])}
+2026-12-23T10:58:46.966066+00:00 Author is linked to {'child': XsdElement(ref='Location', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:46.971328+00:00 --> XsdComplexType
+2026-12-23T10:58:46.971336+00:00 --> Device
+2026-12-23T10:58:46.971340+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.971342+00:00 Device is linked to {}
+2026-12-23T10:58:46.975203+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:46.975210+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:46.975229+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:46.975235+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:46.975240+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:46.975242+00:00 Device is linked to {'child': XsdElement(ref='DeviceIdentifier', occurs=[0, 1])}
+2026-12-23T10:58:46.979091+00:00 Device is linked to {'child': XsdElement(ref='Manufacturer', occurs=[0, 1])}
+2026-12-23T10:58:46.983041+00:00 Device is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:46.987058+00:00 Device is linked to {'child': XsdElement(ref='FirmwareVersion', occurs=[0, 1])}
+2026-12-23T10:58:46.992168+00:00 Device is linked to {'child': XsdElement(ref='SerialNumber', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:46.996112+00:00 --> XsdComplexType
+2026-12-23T10:58:46.996117+00:00 --> Software
+2026-12-23T10:58:46.996120+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:46.996122+00:00 Software is linked to {}
+2026-12-23T10:58:47.000099+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.000107+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.000124+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.000129+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.000135+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:47.000136+00:00 Software is linked to {'child': XsdElement(ref='Manufacturer', occurs=[0, 1])}
+2026-12-23T10:58:47.004279+00:00 Software is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:47.008366+00:00 Software is linked to {'child': XsdElement(ref='Version', occurs=[0, 1])}
+2026-12-23T10:58:47.013482+00:00 Software is linked to {'child': XsdElement(ref='OperatingSystem', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:47.017524+00:00 --> XsdComplexType
+2026-12-23T10:58:47.017529+00:00 --> Category
+2026-12-23T10:58:47.017532+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.017535+00:00 Category is linked to {}
+2026-12-23T10:58:47.021790+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.021801+00:00 Category is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.026197+00:00 Category is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:47.030482+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.030505+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.030508+00:00 Category is linked to {'child': XsdElement(ref='Parameter', occurs=[0, None])}
+2026-12-23T10:58:47.035733+00:00 Category is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, None])}
+2026-12-23T10:58:47.040166+00:00 Category is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:47.044506+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.044518+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.044538+00:00 --> id
+2026-12-23T10:58:47.044543+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.044546+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.048904+00:00 --> XsdComplexType
+2026-12-23T10:58:47.048909+00:00 --> SampleReferenceSet
+2026-12-23T10:58:47.048913+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.048915+00:00 SampleReferenceSet is linked to {}
+2026-12-23T10:58:47.053141+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.053158+00:00 SampleReferenceSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.078954+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.078984+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.078986+00:00 SampleReferenceSet is linked to {'child': XsdElement(ref='SampleReference', occurs=[0, None])}
+2026-12-23T10:58:47.083413+00:00 SampleReferenceSet is linked to {'child': XsdElement(ref='SampleInheritance', occurs=[0, None])}
+2026-12-23T10:58:47.087738+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.087748+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.087757+00:00 --> XsdComplexType
+2026-12-23T10:58:47.087759+00:00 --> ParentDataPointReferenceSet
+2026-12-23T10:58:47.087762+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.087764+00:00 ParentDataPointReferenceSet is linked to {}
+2026-12-23T10:58:47.092004+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.092011+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.092023+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.092026+00:00 ParentDataPointReferenceSet is linked to {'child': XsdElement(ref='ParentDataPointReference', occurs=[1, None])}
+2026-12-23T10:58:47.097051+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.097059+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.097067+00:00 --> XsdComplexType
+2026-12-23T10:58:47.097068+00:00 --> ExperimentDataReferenceSet
+2026-12-23T10:58:47.097071+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.097073+00:00 ExperimentDataReferenceSet is linked to {}
+2026-12-23T10:58:47.101328+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.101335+00:00 ExperimentDataReferenceSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.105913+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.105934+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.105936+00:00 ExperimentDataReferenceSet is linked to {'child': XsdElement(ref='ExperimentDataReference', occurs=[0, None])}
+2026-12-23T10:58:47.110350+00:00 ExperimentDataReferenceSet is linked to {'child': XsdElement(ref='ExperimentDataBulkReference', occurs=[0, None])}
+2026-12-23T10:58:47.114865+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.114874+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.114883+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.114885+00:00 --> Timestamp
+2026-12-23T10:58:47.114888+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.114890+00:00 Timestamp is linked to {}
+2026-12-23T10:58:47.120380+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttribute
+2026-12-23T10:58:47.120408+00:00 --> id
+2026-12-23T10:58:47.120413+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.120416+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.125192+00:00 --> XsdComplexType
+2026-12-23T10:58:47.125199+00:00 --> SampleReference
+2026-12-23T10:58:47.125203+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.125205+00:00 SampleReference is linked to {}
+2026-12-23T10:58:47.129535+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.129541+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.134066+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='sampleID')}
+2026-12-23T10:58:47.139799+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:47.144634+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='samplePurpose')}
+2026-12-23T10:58:47.149266+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.149286+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.149292+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.149295+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.149304+00:00 --> XsdComplexType
+2026-12-23T10:58:47.149307+00:00 --> SampleInheritance
+2026-12-23T10:58:47.149309+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.149311+00:00 SampleInheritance is linked to {}
+2026-12-23T10:58:47.153866+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.153877+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.159402+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:47.163922+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='samplePurpose')}
+2026-12-23T10:58:47.168457+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.168477+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.168483+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.168486+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.168504+00:00 --> id
+2026-12-23T10:58:47.168509+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.168511+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.173330+00:00 --> name
+2026-12-23T10:58:47.173339+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.173342+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.178829+00:00 --> uri
+2026-12-23T10:58:47.178836+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.178851+00:00 uri is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.183462+00:00 --> sha256
+2026-12-23T10:58:47.183469+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.183483+00:00 sha256 is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.188238+00:00 --> XsdComplexType
+2026-12-23T10:58:47.188246+00:00 --> Extension
+2026-12-23T10:58:47.188250+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.188252+00:00 Extension is linked to {}
+2026-12-23T10:58:47.192885+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.192892+00:00 Extension is linked to {'attribute': XsdAttribute(name='uri')}
+2026-12-23T10:58:47.198325+00:00 Extension is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:47.202979+00:00 Extension is linked to {'attribute': XsdAttribute(name='sha256')}
+2026-12-23T10:58:47.207874+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.207897+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.207903+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.207906+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.207924+00:00 --> uri
+2026-12-23T10:58:47.207929+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.207943+00:00 uri is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.212770+00:00 --> name
+2026-12-23T10:58:47.212781+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.212795+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.217576+00:00 --> sha256
+2026-12-23T10:58:47.217583+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.217595+00:00 sha256 is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.223420+00:00 --> XsdComplexType
+2026-12-23T10:58:47.223429+00:00 --> ParentDataPointReference
+2026-12-23T10:58:47.223432+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.223434+00:00 ParentDataPointReference is linked to {}
+2026-12-23T10:58:47.228190+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.228198+00:00 ParentDataPointReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.233054+00:00 ParentDataPointReference is linked to {'attribute': XsdAttribute(name='seriesID')}
+2026-12-23T10:58:47.237922+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.237943+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.237947+00:00 ParentDataPointReference is linked to {'child': XsdElement(ref='StartValue', occurs=[1, 1])}
+2026-12-23T10:58:47.243944+00:00 ParentDataPointReference is linked to {'child': XsdElement(ref='EndValue', occurs=[0, 1])}
+2026-12-23T10:58:47.248829+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.248839+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.248855+00:00 --> id
+2026-12-23T10:58:47.248859+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.248862+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.253987+00:00 --> seriesID
+2026-12-23T10:58:47.254003+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.254023+00:00 seriesID is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.259314+00:00 --> XsdComplexType
+2026-12-23T10:58:47.259320+00:00 --> StartValue
+2026-12-23T10:58:47.259324+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.259326+00:00 StartValue is linked to {}
+2026-12-23T10:58:47.265172+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.265178+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.265197+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.265203+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.265208+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:47.265210+00:00 StartValue is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:47.270215+00:00 StartValue is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:47.275629+00:00 StartValue is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:47.280830+00:00 StartValue is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:47.287088+00:00 --> XsdComplexType
+2026-12-23T10:58:47.287101+00:00 --> EndValue
+2026-12-23T10:58:47.287106+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.287111+00:00 EndValue is linked to {}
+2026-12-23T10:58:47.292459+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.292466+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.292485+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.292491+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.292496+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:47.292498+00:00 EndValue is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:47.297947+00:00 EndValue is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:47.303408+00:00 EndValue is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:47.330990+00:00 EndValue is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdAttribute
+2026-12-23T10:58:47.336370+00:00 --> id
+2026-12-23T10:58:47.336388+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.336396+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.342323+00:00 --> sampleID
+2026-12-23T10:58:47.342334+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.342353+00:00 sampleID is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.348343+00:00 --> role
+2026-12-23T10:58:47.348351+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.348363+00:00 role is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.353709+00:00 --> samplePurpose
+2026-12-23T10:58:47.353721+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.353737+00:00 samplePurpose is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.359104+00:00 --> id
+2026-12-23T10:58:47.359112+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.359115+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.364390+00:00 --> role
+2026-12-23T10:58:47.364397+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.364401+00:00 role is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.370522+00:00 --> samplePurpose
+2026-12-23T10:58:47.370532+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.370536+00:00 samplePurpose is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.375778+00:00 --> id
+2026-12-23T10:58:47.375785+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.375789+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.381093+00:00 --> XsdComplexType
+2026-12-23T10:58:47.381098+00:00 --> ExperimentDataReference
+2026-12-23T10:58:47.381102+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.381104+00:00 ExperimentDataReference is linked to {}
+2026-12-23T10:58:47.387057+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.387067+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.392438+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:47.397690+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='dataPurpose')}
+2026-12-23T10:58:47.403045+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='experimentStepID')}
+2026-12-23T10:58:47.409759+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.409795+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.409800+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.409804+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.409815+00:00 --> XsdComplexType
+2026-12-23T10:58:47.409816+00:00 --> ExperimentDataBulkReference
+2026-12-23T10:58:47.409820+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.409822+00:00 ExperimentDataBulkReference is linked to {}
+2026-12-23T10:58:47.415250+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.415258+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.420685+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:47.426965+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='dataPurpose')}
+2026-12-23T10:58:47.432341+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='experimentStepIDPrefix')}
+2026-12-23T10:58:47.437727+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.437750+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.437756+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.437760+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.437783+00:00 --> id
+2026-12-23T10:58:47.437788+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.437790+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.443358+00:00 --> role
+2026-12-23T10:58:47.443366+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.443374+00:00 --> dataPurpose
+2026-12-23T10:58:47.443377+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.443381+00:00 --> experimentStepID
+2026-12-23T10:58:47.443384+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.443397+00:00 --> id
+2026-12-23T10:58:47.443399+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.443402+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.449684+00:00 --> role
+2026-12-23T10:58:47.449692+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.449696+00:00 --> dataPurpose
+2026-12-23T10:58:47.449698+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.449700+00:00 --> experimentStepIDPrefix
+2026-12-23T10:58:47.449702+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:47.449714+00:00 --> id
+2026-12-23T10:58:47.449716+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.449718+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.455199+00:00 --> name
+2026-12-23T10:58:47.455212+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.455216+00:00 name is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.460858+00:00 --> XsdComplexType
+2026-12-23T10:58:47.460864+00:00 --> SeriesSet
+2026-12-23T10:58:47.460868+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.460869+00:00 SeriesSet is linked to {}
+2026-12-23T10:58:47.466945+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.466952+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.472519+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:47.478171+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='length')}
+2026-12-23T10:58:47.483603+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.483624+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.483627+00:00 SeriesSet is linked to {'child': XsdElement(ref='Series', occurs=[1, None])}
+2026-12-23T10:58:47.490004+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.490019+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.490029+00:00 --> XsdComplexType
+2026-12-23T10:58:47.490030+00:00 --> Category
+2026-12-23T10:58:47.490033+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.490035+00:00 Category is linked to {}
+2026-12-23T10:58:47.495542+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.495549+00:00 Category is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.501148+00:00 Category is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:47.507715+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.507740+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.507742+00:00 Category is linked to {'child': XsdElement(ref='Parameter', occurs=[0, None])}
+2026-12-23T10:58:47.513335+00:00 Category is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, None])}
+2026-12-23T10:58:47.518927+00:00 Category is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:47.524872+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.524886+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.524898+00:00 --> XsdComplexType
+2026-12-23T10:58:47.524900+00:00 --> ExperimentStepSet
+2026-12-23T10:58:47.524903+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.524905+00:00 ExperimentStepSet is linked to {}
+2026-12-23T10:58:47.531463+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.531471+00:00 ExperimentStepSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.537107+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.537142+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.537145+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='Template', occurs=[0, None])}
+2026-12-23T10:58:47.543118+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='ExperimentStep', occurs=[1, None])}
+2026-12-23T10:58:47.572506+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.572524+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:47.572544+00:00 --> id
+2026-12-23T10:58:47.572550+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.572553+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.578359+00:00 --> name
+2026-12-23T10:58:47.578370+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.578373+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.583808+00:00 --> length
+2026-12-23T10:58:47.583815+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.583831+00:00 length is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.590128+00:00 --> XsdComplexType
+2026-12-23T10:58:47.590137+00:00 --> Series
+2026-12-23T10:58:47.590140+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.590143+00:00 Series is linked to {}
+2026-12-23T10:58:47.595610+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.595618+00:00 Series is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:47.601092+00:00 Series is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:47.606704+00:00 Series is linked to {'attribute': XsdAttribute(name='dependency')}
+2026-12-23T10:58:47.613379+00:00 Series is linked to {'attribute': XsdAttribute(name='seriesID')}
+2026-12-23T10:58:47.619083+00:00 Series is linked to {'attribute': XsdAttribute(name='visible')}
+2026-12-23T10:58:47.624888+00:00 Series is linked to {'attribute': XsdAttribute(name='plotScale')}
+2026-12-23T10:58:47.631402+00:00 Series is linked to {'attribute': XsdAttribute(name='seriesType')}
+2026-12-23T10:58:47.637170+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.637197+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.637200+00:00 Series is linked to {'child': XsdElement(ref='IndividualValueSet', occurs=[1, None])}
+2026-12-23T10:58:47.643037+00:00 Series is linked to {'child': XsdElement(ref='EncodedValueSet', occurs=[1, None])}
+2026-12-23T10:58:47.649619+00:00 Series is linked to {'child': XsdElement(ref='AutoIncrementedValueSet', occurs=[1, None])}
+2026-12-23T10:58:47.655566+00:00 Series is linked to {'child': XsdElement(ref='Unit', occurs=[0, 1])}
+2026-12-23T10:58:47.661649+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.661660+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:47.661675+00:00 Matched with rule 9) complexType with choice -> subClassOf
+2026-12-23T10:58:47.661677+00:00 Series is linked to {'child': XsdElement(ref='IndividualValueSet', occurs=[1, None])}
+2026-12-23T10:58:47.668207+00:00 Series is linked to {'child': XsdElement(ref='EncodedValueSet', occurs=[1, None])}
+2026-12-23T10:58:47.674421+00:00 Series is linked to {'child': XsdElement(ref='AutoIncrementedValueSet', occurs=[1, None])}
+XsdAttribute
+2026-12-23T10:58:47.680543+00:00 --> id
+2026-12-23T10:58:47.680555+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.680558+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.687403+00:00 --> name
+2026-12-23T10:58:47.687416+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.687419+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.693645+00:00 --> dependency
+2026-12-23T10:58:47.693655+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.693672+00:00 dependency is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.699633+00:00 --> seriesID
+2026-12-23T10:58:47.699641+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.699652+00:00 seriesID is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.706361+00:00 --> visible
+2026-12-23T10:58:47.706370+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.706382+00:00 visible is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.712316+00:00 --> plotScale
+2026-12-23T10:58:47.712324+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.712336+00:00 plotScale is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.718328+00:00 --> seriesType
+2026-12-23T10:58:47.718335+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.718345+00:00 seriesType is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:47.725339+00:00 --> XsdComplexType
+2026-12-23T10:58:47.725349+00:00 --> IndividualValueSet
+2026-12-23T10:58:47.725352+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.725355+00:00 IndividualValueSet is linked to {}
+2026-12-23T10:58:47.731453+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.731461+00:00 IndividualValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:47.737658+00:00 IndividualValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:47.744591+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.744616+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.744624+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.744631+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:47.744632+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:47.750871+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:47.757114+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:47.764203+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+2026-12-23T10:58:47.770632+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='S', occurs=[1, 1])}
+2026-12-23T10:58:47.777049+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='Boolean', occurs=[1, 1])}
+2026-12-23T10:58:47.809789+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='DateTime', occurs=[1, 1])}
+2026-12-23T10:58:47.816193+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='PNG', occurs=[1, 1])}
+2026-12-23T10:58:47.822622+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='EmbeddedXML', occurs=[1, 1])}
+2026-12-23T10:58:47.829720+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='SVG', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:47.836203+00:00 --> XsdComplexType
+2026-12-23T10:58:47.836209+00:00 --> EncodedValueSet
+2026-12-23T10:58:47.836213+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.836215+00:00 EncodedValueSet is linked to {}
+2026-12-23T10:58:47.842637+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.842644+00:00 EncodedValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:47.849682+00:00 EncodedValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:47.856321+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.856350+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.856354+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.856357+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.856365+00:00 --> XsdComplexType
+2026-12-23T10:58:47.856367+00:00 --> AutoIncrementedValueSet
+2026-12-23T10:58:47.856370+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.856371+00:00 AutoIncrementedValueSet is linked to {}
+2026-12-23T10:58:47.862804+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.862810+00:00 AutoIncrementedValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:47.870058+00:00 AutoIncrementedValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:47.876720+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.876742+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.876745+00:00 AutoIncrementedValueSet is linked to {'child': XsdElement(ref='StartValue', occurs=[1, 1])}
+2026-12-23T10:58:47.883599+00:00 AutoIncrementedValueSet is linked to {'child': XsdElement(ref='Increment', occurs=[1, 1])}
+2026-12-23T10:58:47.890274+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.890286+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.890296+00:00 --> XsdComplexType
+2026-12-23T10:58:47.890298+00:00 --> Unit
+2026-12-23T10:58:47.890301+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:47.890303+00:00 Unit is linked to {}
+2026-12-23T10:58:47.896919+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:47.896926+00:00 Unit is linked to {'attribute': XsdAttribute(name='label')}
+2026-12-23T10:58:47.904335+00:00 Unit is linked to {'attribute': XsdAttribute(name='quantity')}
+2026-12-23T10:58:47.911182+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:47.911202+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:47.911204+00:00 Unit is linked to {'child': XsdElement(ref='SIUnit', occurs=[0, None])}
+2026-12-23T10:58:47.917858+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:47.917867+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:47.917886+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.917888+00:00 --> I
+2026-12-23T10:58:47.917891+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.917893+00:00 I is linked to {}
+2026-12-23T10:58:47.925462+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.925480+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.925482+00:00 --> L
+2026-12-23T10:58:47.925485+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.925487+00:00 L is linked to {}
+2026-12-23T10:58:47.932292+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.932305+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.932307+00:00 --> F
+2026-12-23T10:58:47.932310+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.932312+00:00 F is linked to {}
+2026-12-23T10:58:47.940093+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.940118+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.940121+00:00 --> D
+2026-12-23T10:58:47.940125+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.940127+00:00 D is linked to {}
+2026-12-23T10:58:47.946996+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.947012+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.947014+00:00 --> S
+2026-12-23T10:58:47.947017+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.947019+00:00 S is linked to {}
+2026-12-23T10:58:47.953746+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.953763+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.953765+00:00 --> Boolean
+2026-12-23T10:58:47.953769+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.953770+00:00 Boolean is linked to {}
+2026-12-23T10:58:47.961162+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.961173+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.961175+00:00 --> DateTime
+2026-12-23T10:58:47.961178+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.961180+00:00 DateTime is linked to {}
+2026-12-23T10:58:47.967931+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.967942+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.967944+00:00 --> PNG
+2026-12-23T10:58:47.967947+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.967948+00:00 PNG is linked to {}
+2026-12-23T10:58:47.974715+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.974729+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.974731+00:00 --> EmbeddedXML
+2026-12-23T10:58:47.974734+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.974736+00:00 EmbeddedXML is linked to {}
+2026-12-23T10:58:47.982354+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:47.982366+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:47.982368+00:00 --> SVG
+2026-12-23T10:58:47.982371+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:47.982373+00:00 SVG is linked to {}
+2026-12-23T10:58:47.989456+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttribute
+2026-12-23T10:58:47.989487+00:00 --> startIndex
+2026-12-23T10:58:47.989492+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.989507+00:00 startIndex is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:47.997452+00:00 --> endIndex
+2026-12-23T10:58:47.997464+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:47.997479+00:00 endIndex is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.004676+00:00 --> startIndex
+2026-12-23T10:58:48.004696+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.004701+00:00 startIndex is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.011818+00:00 --> endIndex
+2026-12-23T10:58:48.011828+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.011832+00:00 endIndex is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.045474+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.045487+00:00 --> I
+2026-12-23T10:58:48.045492+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.045495+00:00 I is linked to {}
+2026-12-23T10:58:48.052487+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.052511+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.052513+00:00 --> L
+2026-12-23T10:58:48.052517+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.052519+00:00 L is linked to {}
+2026-12-23T10:58:48.059360+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.059374+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.059376+00:00 --> F
+2026-12-23T10:58:48.059379+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.059381+00:00 F is linked to {}
+2026-12-23T10:58:48.066991+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.067006+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.067009+00:00 --> D
+2026-12-23T10:58:48.067012+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.067014+00:00 D is linked to {}
+2026-12-23T10:58:48.074046+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttribute
+2026-12-23T10:58:48.074086+00:00 --> startIndex
+2026-12-23T10:58:48.074090+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.074093+00:00 startIndex is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.081752+00:00 --> endIndex
+2026-12-23T10:58:48.081760+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.081764+00:00 endIndex is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.088859+00:00 --> XsdComplexType
+2026-12-23T10:58:48.088866+00:00 --> StartValue
+2026-12-23T10:58:48.088870+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.088872+00:00 StartValue is linked to {}
+2026-12-23T10:58:48.095750+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.095757+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.095777+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.095785+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.095790+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:48.095792+00:00 StartValue is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:48.103497+00:00 StartValue is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:48.110583+00:00 StartValue is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:48.117991+00:00 StartValue is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:48.125095+00:00 --> XsdComplexType
+2026-12-23T10:58:48.125101+00:00 --> Increment
+2026-12-23T10:58:48.125105+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.125107+00:00 Increment is linked to {}
+2026-12-23T10:58:48.131993+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.131999+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.132016+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.132022+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.132027+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:48.132029+00:00 Increment is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:48.139715+00:00 Increment is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:48.146882+00:00 Increment is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:48.154577+00:00 Increment is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdAttribute
+2026-12-23T10:58:48.161604+00:00 --> label
+2026-12-23T10:58:48.161614+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.161630+00:00 label is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.168767+00:00 --> quantity
+2026-12-23T10:58:48.168779+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.168792+00:00 quantity is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.176573+00:00 --> XsdComplexType
+2026-12-23T10:58:48.176578+00:00 --> SIUnit
+2026-12-23T10:58:48.176581+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.176583+00:00 SIUnit is linked to {}
+2026-12-23T10:58:48.183627+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.183633+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='factor')}
+2026-12-23T10:58:48.191351+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='exponent')}
+2026-12-23T10:58:48.198488+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='offset')}
+2026-12-23T10:58:48.205745+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.205782+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.205788+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.205791+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:48.205814+00:00 --> factor
+2026-12-23T10:58:48.205819+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:48.205823+00:00 --> exponent
+2026-12-23T10:58:48.205826+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:48.205828+00:00 --> offset
+2026-12-23T10:58:48.205830+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:48.205837+00:00 --> id
+2026-12-23T10:58:48.205839+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.205841+00:00 id is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.213809+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.213815+00:00 --> Timestamp
+2026-12-23T10:58:48.213819+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.213821+00:00 Timestamp is linked to {}
+2026-12-23T10:58:48.220926+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.220940+00:00 --> XsdComplexType
+2026-12-23T10:58:48.220942+00:00 --> Author
+2026-12-23T10:58:48.220944+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.220946+00:00 Author is linked to {}
+2026-12-23T10:58:48.228368+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.228375+00:00 Author is linked to {'attribute': XsdAttribute(name='userType')}
+2026-12-23T10:58:48.235519+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.235541+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.235548+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.235554+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:48.235556+00:00 Author is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:48.243024+00:00 Author is linked to {'child': XsdElement(ref='Affiliation', occurs=[0, 1])}
+2026-12-23T10:58:48.278389+00:00 Author is linked to {'child': XsdElement(ref='Role', occurs=[0, 1])}
+2026-12-23T10:58:48.285639+00:00 Author is linked to {'child': XsdElement(ref='Email', occurs=[0, 1])}
+2026-12-23T10:58:48.293504+00:00 Author is linked to {'child': XsdElement(ref='Phone', occurs=[0, 1])}
+2026-12-23T10:58:48.300812+00:00 Author is linked to {'child': XsdElement(ref='Location', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:48.308053+00:00 --> XsdComplexType
+2026-12-23T10:58:48.308060+00:00 --> Software
+2026-12-23T10:58:48.308064+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.308066+00:00 Software is linked to {}
+2026-12-23T10:58:48.315986+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.315992+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.316010+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.316015+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.316021+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:48.316022+00:00 Software is linked to {'child': XsdElement(ref='Manufacturer', occurs=[0, 1])}
+2026-12-23T10:58:48.323130+00:00 Software is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:48.331172+00:00 Software is linked to {'child': XsdElement(ref='Version', occurs=[0, 1])}
+2026-12-23T10:58:48.338560+00:00 Software is linked to {'child': XsdElement(ref='OperatingSystem', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:48.345915+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.345924+00:00 --> Action
+2026-12-23T10:58:48.345928+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.345930+00:00 Action is linked to {}
+2026-12-23T10:58:48.353977+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.353992+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.353995+00:00 --> Reason
+2026-12-23T10:58:48.353997+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.353999+00:00 Reason is linked to {}
+2026-12-23T10:58:48.361121+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.361133+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.361135+00:00 --> Comment
+2026-12-23T10:58:48.361138+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.361139+00:00 Comment is linked to {}
+2026-12-23T10:58:48.368857+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.368877+00:00 --> XsdComplexType
+2026-12-23T10:58:48.368879+00:00 --> Diff
+2026-12-23T10:58:48.368883+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.368886+00:00 Diff is linked to {}
+2026-12-23T10:58:48.376144+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.376151+00:00 Diff is linked to {'attribute': XsdAttribute(name='scope')}
+2026-12-23T10:58:48.383959+00:00 Diff is linked to {'attribute': XsdAttribute(name='changedItem')}
+2026-12-23T10:58:48.391278+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.391302+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.391308+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.391312+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:48.391321+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.391323+00:00 --> Reference
+2026-12-23T10:58:48.391326+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.391328+00:00 Reference is linked to {}
+2026-12-23T10:58:48.398805+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttribute
+2026-12-23T10:58:48.398838+00:00 --> scope
+2026-12-23T10:58:48.398843+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.398857+00:00 scope is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.406912+00:00 --> changedItem
+2026-12-23T10:58:48.406920+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.406935+00:00 changedItem is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.414350+00:00 --> XsdAtomicBuiltin
+2026-12-23T10:58:48.414358+00:00 --> OldValue
+XsdElement
+2026-12-23T10:58:48.414364+00:00 --> XsdAtomicBuiltin
+2026-12-23T10:58:48.414366+00:00 --> NewValue
+XsdAttribute
+2026-12-23T10:58:48.414381+00:00 --> id
+2026-12-23T10:58:48.414385+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.414388+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.422337+00:00 --> name
+2026-12-23T10:58:48.422345+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.422348+00:00 name is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.429730+00:00 --> XsdComplexType
+2026-12-23T10:58:48.429737+00:00 --> Parameter
+2026-12-23T10:58:48.429740+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.429742+00:00 Parameter is linked to {}
+2026-12-23T10:58:48.437154+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.437161+00:00 Parameter is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:48.445122+00:00 Parameter is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:48.452652+00:00 Parameter is linked to {'attribute': XsdAttribute(name='parameterType')}
+2026-12-23T10:58:48.460690+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.460717+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.460719+00:00 Parameter is linked to {'child': XsdElement(ref='Unit', occurs=[0, 1])}
+2026-12-23T10:58:48.468167+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.468181+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:48.468183+00:00 Parameter is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:48.476133+00:00 Parameter is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:48.515226+00:00 Parameter is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:48.522729+00:00 Parameter is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+2026-12-23T10:58:48.530763+00:00 Parameter is linked to {'child': XsdElement(ref='S', occurs=[1, 1])}
+2026-12-23T10:58:48.538310+00:00 Parameter is linked to {'child': XsdElement(ref='Boolean', occurs=[1, 1])}
+2026-12-23T10:58:48.546320+00:00 Parameter is linked to {'child': XsdElement(ref='DateTime', occurs=[1, 1])}
+2026-12-23T10:58:48.553896+00:00 Parameter is linked to {'child': XsdElement(ref='PNG', occurs=[1, 1])}
+2026-12-23T10:58:48.562054+00:00 Parameter is linked to {'child': XsdElement(ref='EmbeddedXML', occurs=[1, 1])}
+2026-12-23T10:58:48.569694+00:00 Parameter is linked to {'child': XsdElement(ref='SVG', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:48.577390+00:00 --> XsdComplexType
+2026-12-23T10:58:48.577397+00:00 --> SeriesSet
+2026-12-23T10:58:48.577400+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.577402+00:00 SeriesSet is linked to {}
+2026-12-23T10:58:48.585698+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.585705+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:48.593385+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:48.601756+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='length')}
+2026-12-23T10:58:48.609369+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.609390+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.609393+00:00 SeriesSet is linked to {'child': XsdElement(ref='Series', occurs=[1, None])}
+2026-12-23T10:58:48.617654+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.617669+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:48.617681+00:00 --> XsdComplexType
+2026-12-23T10:58:48.617683+00:00 --> Category
+2026-12-23T10:58:48.617686+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.617688+00:00 Category is linked to {}
+2026-12-23T10:58:48.625474+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.625483+00:00 Category is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:48.633139+00:00 Category is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:48.641431+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.641453+00:00 Category is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:48.649207+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.649214+00:00 Category is linked to {'child': XsdElement(ref='Parameter', occurs=[0, None])}
+2026-12-23T10:58:48.657330+00:00 Category is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, None])}
+2026-12-23T10:58:48.664957+00:00 Category is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:48.673043+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.673053+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:48.673072+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.673074+00:00 --> I
+2026-12-23T10:58:48.673077+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.673079+00:00 I is linked to {}
+2026-12-23T10:58:48.680791+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.680812+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.680814+00:00 --> L
+2026-12-23T10:58:48.680817+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.680819+00:00 L is linked to {}
+2026-12-23T10:58:48.688892+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.688905+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.688907+00:00 --> F
+2026-12-23T10:58:48.688910+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.688912+00:00 F is linked to {}
+2026-12-23T10:58:48.696418+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.696432+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.696435+00:00 --> D
+2026-12-23T10:58:48.696438+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.696440+00:00 D is linked to {}
+2026-12-23T10:58:48.704049+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.704061+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.704064+00:00 --> S
+2026-12-23T10:58:48.704066+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.704068+00:00 S is linked to {}
+2026-12-23T10:58:48.740672+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.740698+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.740701+00:00 --> Boolean
+2026-12-23T10:58:48.740705+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.740708+00:00 Boolean is linked to {}
+2026-12-23T10:58:48.748652+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.748679+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.748682+00:00 --> DateTime
+2026-12-23T10:58:48.748687+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.748689+00:00 DateTime is linked to {}
+2026-12-23T10:58:48.756812+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.756825+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.756828+00:00 --> PNG
+2026-12-23T10:58:48.756831+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.756833+00:00 PNG is linked to {}
+2026-12-23T10:58:48.764619+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.764634+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.764637+00:00 --> EmbeddedXML
+2026-12-23T10:58:48.764640+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.764642+00:00 EmbeddedXML is linked to {}
+2026-12-23T10:58:48.772689+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.772701+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.772704+00:00 --> SVG
+2026-12-23T10:58:48.772707+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.772709+00:00 SVG is linked to {}
+2026-12-23T10:58:48.780423+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttribute
+2026-12-23T10:58:48.780448+00:00 --> id
+2026-12-23T10:58:48.780453+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.780456+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.788118+00:00 --> name
+2026-12-23T10:58:48.788127+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.788131+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:48.796542+00:00 --> parameterType
+2026-12-23T10:58:48.796552+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.796570+00:00 parameterType is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.804423+00:00 --> XsdComplexType
+2026-12-23T10:58:48.804428+00:00 --> Unit
+2026-12-23T10:58:48.804432+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.804434+00:00 Unit is linked to {}
+2026-12-23T10:58:48.812631+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.812639+00:00 Unit is linked to {'attribute': XsdAttribute(name='label')}
+2026-12-23T10:58:48.820480+00:00 Unit is linked to {'attribute': XsdAttribute(name='quantity')}
+2026-12-23T10:58:48.828689+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.828715+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.828718+00:00 Unit is linked to {'child': XsdElement(ref='SIUnit', occurs=[0, None])}
+2026-12-23T10:58:48.836496+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.836509+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:48.836540+00:00 --> XsdComplexType
+2026-12-23T10:58:48.836542+00:00 --> Tag
+2026-12-23T10:58:48.836545+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:48.836547+00:00 Tag is linked to {}
+2026-12-23T10:58:48.844769+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:48.844780+00:00 Tag is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:48.852408+00:00 Tag is linked to {'attribute': XsdAttribute(name='value')}
+2026-12-23T10:58:48.860065+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:48.860082+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:48.860089+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:48.860093+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdAttribute
+2026-12-23T10:58:48.860108+00:00 --> name
+2026-12-23T10:58:48.860112+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:48.860116+00:00 --> value
+2026-12-23T10:58:48.860119+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:48.860125+00:00 --> userType
+2026-12-23T10:58:48.860128+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:48.860140+00:00 userType is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:48.868877+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.868884+00:00 --> Name
+2026-12-23T10:58:48.868888+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.868890+00:00 Name is linked to {}
+2026-12-23T10:58:48.876529+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.876542+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.876544+00:00 --> Affiliation
+2026-12-23T10:58:48.876547+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.876549+00:00 Affiliation is linked to {}
+2026-12-23T10:58:48.885047+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.885066+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.885068+00:00 --> Role
+2026-12-23T10:58:48.885072+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.885073+00:00 Role is linked to {}
+2026-12-23T10:58:48.892797+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.892810+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.892812+00:00 --> Email
+2026-12-23T10:58:48.892815+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.892817+00:00 Email is linked to {}
+2026-12-23T10:58:48.901044+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.901057+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.901059+00:00 --> Phone
+2026-12-23T10:58:48.901063+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.901064+00:00 Phone is linked to {}
+2026-12-23T10:58:48.908952+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.908963+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.908966+00:00 --> Location
+2026-12-23T10:58:48.908969+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.908970+00:00 Location is linked to {}
+2026-12-23T10:58:48.917291+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.917320+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.917323+00:00 --> DeviceIdentifier
+2026-12-23T10:58:48.917326+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.917327+00:00 DeviceIdentifier is linked to {}
+2026-12-23T10:58:48.925055+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.925066+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.925069+00:00 --> Manufacturer
+2026-12-23T10:58:48.925072+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.925074+00:00 Manufacturer is linked to {}
+2026-12-23T10:58:48.933022+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.933037+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.933039+00:00 --> Name
+2026-12-23T10:58:48.933042+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.933044+00:00 Name is linked to {}
+2026-12-23T10:58:48.970698+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.970724+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.970727+00:00 --> FirmwareVersion
+2026-12-23T10:58:48.970731+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.970733+00:00 FirmwareVersion is linked to {}
+2026-12-23T10:58:48.978515+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.978531+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.978534+00:00 --> SerialNumber
+2026-12-23T10:58:48.978537+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.978539+00:00 SerialNumber is linked to {}
+2026-12-23T10:58:48.986912+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.986936+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.986939+00:00 --> Manufacturer
+2026-12-23T10:58:48.986942+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.986944+00:00 Manufacturer is linked to {}
+2026-12-23T10:58:48.994816+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:48.994828+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:48.994830+00:00 --> Name
+2026-12-23T10:58:48.994834+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:48.994836+00:00 Name is linked to {}
+2026-12-23T10:58:49.003374+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:49.003393+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:49.003396+00:00 --> Version
+2026-12-23T10:58:49.003399+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:49.003401+00:00 Version is linked to {}
+2026-12-23T10:58:49.011169+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdElement
+2026-12-23T10:58:49.011192+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:49.011194+00:00 --> OperatingSystem
+2026-12-23T10:58:49.011199+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:49.011201+00:00 OperatingSystem is linked to {}
+2026-12-23T10:58:49.019963+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+XsdAttributeGroup
+2026-12-23T10:58:49.020014+00:00 --> SampleAttributes
+2026-12-23T10:58:49.020027+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.020030+00:00 SampleAttributes is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:49.028026+00:00 SampleAttributes is linked to {'attribute': XsdAttribute(name='samplePurpose')}
+2026-12-23T10:58:49.036787+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.036817+00:00 SampleAttributes is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.044940+00:00 --> role
+2026-12-23T10:58:49.044953+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.044957+00:00 role is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.052962+00:00 --> samplePurpose
+2026-12-23T10:58:49.052971+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.052974+00:00 samplePurpose is linked to {'attribute': 'annotation'}
+XsdAttributeGroup
+2026-12-23T10:58:49.061620+00:00 --> ExperimentDataAttributes
+2026-12-23T10:58:49.061646+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.061652+00:00 ExperimentDataAttributes is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:49.069922+00:00 ExperimentDataAttributes is linked to {'attribute': XsdAttribute(name='dataPurpose')}
+2026-12-23T10:58:49.078566+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.078594+00:00 ExperimentDataAttributes is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.086879+00:00 --> role
+2026-12-23T10:58:49.086889+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttribute
+2026-12-23T10:58:49.086894+00:00 --> dataPurpose
+2026-12-23T10:58:49.086896+00:00 Matched with rule 5c) annotation (attribute) -> comment
+XsdAttributeGroup
+2026-12-23T10:58:49.086903+00:00 --> ValueSet
+2026-12-23T10:58:49.086910+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.086913+00:00 ValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:49.095522+00:00 ValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:49.103708+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.103732+00:00 ValueSet is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.112244+00:00 --> startIndex
+2026-12-23T10:58:49.112254+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.112257+00:00 startIndex is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.120428+00:00 --> endIndex
+2026-12-23T10:58:49.120436+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.120439+00:00 endIndex is linked to {'attribute': 'annotation'}
+XsdAttributeGroup
+2026-12-23T10:58:49.129085+00:00 --> SignableItem
+2026-12-23T10:58:49.129163+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.129168+00:00 SignableItem is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.137594+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.137618+00:00 SignableItem is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.146386+00:00 --> id
+2026-12-23T10:58:49.146404+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.146408+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttributeGroup
+2026-12-23T10:58:49.155052+00:00 --> SignableItemWithName
+2026-12-23T10:58:49.155067+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.155071+00:00 SignableItemWithName is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.163976+00:00 SignableItemWithName is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:49.202760+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.202800+00:00 SignableItemWithName is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.211042+00:00 --> id
+2026-12-23T10:58:49.211052+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.211055+00:00 id is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.219840+00:00 --> name
+2026-12-23T10:58:49.219854+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.219857+00:00 name is linked to {'attribute': 'annotation'}
+XsdAttributeGroup
+2026-12-23T10:58:49.227999+00:00 --> SourceDataLocation
+2026-12-23T10:58:49.228016+00:00 Matched with rule 4) attributeGroups -> DatatypeProperty (superProperty)
+2026-12-23T10:58:49.228022+00:00 SourceDataLocation is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:49.237108+00:00 Matched with rule 5d) annotation (attributeGroup) -> comment
+2026-12-23T10:58:49.237132+00:00 SourceDataLocation is linked to {'attribute': 'annotation'}
+XsdAttribute
+2026-12-23T10:58:49.245267+00:00 --> sourceDataLocation
+2026-12-23T10:58:49.245276+00:00 Matched with rule 5c) annotation (attribute) -> comment
+2026-12-23T10:58:49.245280+00:00 sourceDataLocation is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:49.254020+00:00 --> XsdComplexType
+2026-12-23T10:58:49.254026+00:00 --> AnIML
+2026-12-23T10:58:49.254029+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.254031+00:00 AnIML is linked to {}
+2026-12-23T10:58:49.262526+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.262539+00:00 AnIML is linked to {'attribute': XsdAttribute(name='version')}
+2026-12-23T10:58:49.271435+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.271459+00:00 AnIML is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.279795+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.279813+00:00 AnIML is linked to {'child': XsdElement(ref='SampleSet', occurs=[0, 1])}
+2026-12-23T10:58:49.288857+00:00 AnIML is linked to {'child': XsdElement(ref='ExperimentStepSet', occurs=[0, 1])}
+2026-12-23T10:58:49.297365+00:00 AnIML is linked to {'child': XsdElement(ref='AuditTrailEntrySet', occurs=[0, 1])}
+2026-12-23T10:58:49.306315+00:00 AnIML is linked to {'child': XsdElement(ref='SignatureSet', occurs=[0, 1])}
+2026-12-23T10:58:49.314731+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.314742+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.314755+00:00 --> XsdComplexType
+2026-12-23T10:58:49.314757+00:00 --> SampleSet
+2026-12-23T10:58:49.314760+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.314761+00:00 SampleSet is linked to {}
+2026-12-23T10:58:49.323714+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.323721+00:00 SampleSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.332173+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.332198+00:00 SampleSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.341373+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.341380+00:00 SampleSet is linked to {'child': XsdElement(ref='Sample', occurs=[1, None])}
+2026-12-23T10:58:49.349832+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.349843+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.349855+00:00 --> XsdComplexType
+2026-12-23T10:58:49.349857+00:00 --> ExperimentStepSet
+2026-12-23T10:58:49.349861+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.349863+00:00 ExperimentStepSet is linked to {}
+2026-12-23T10:58:49.358770+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.358780+00:00 ExperimentStepSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.367437+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.367462+00:00 ExperimentStepSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.376523+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.376529+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='Template', occurs=[0, None])}
+2026-12-23T10:58:49.384958+00:00 ExperimentStepSet is linked to {'child': XsdElement(ref='ExperimentStep', occurs=[1, None])}
+2026-12-23T10:58:49.425929+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.425947+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.425961+00:00 --> XsdComplexType
+2026-12-23T10:58:49.425963+00:00 --> AuditTrailEntrySet
+2026-12-23T10:58:49.425967+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.425969+00:00 AuditTrailEntrySet is linked to {}
+2026-12-23T10:58:49.434554+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.434616+00:00 AuditTrailEntrySet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.443614+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.443637+00:00 AuditTrailEntrySet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.452104+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.452111+00:00 AuditTrailEntrySet is linked to {'child': XsdElement(ref='AuditTrailEntry', occurs=[0, None])}
+2026-12-23T10:58:49.461001+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.461011+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.461022+00:00 --> XsdComplexType
+2026-12-23T10:58:49.461024+00:00 --> SignatureSet
+2026-12-23T10:58:49.461027+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.461029+00:00 SignatureSet is linked to {}
+2026-12-23T10:58:49.469536+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.469544+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.469562+00:00 SignatureSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.478590+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.478601+00:00 SignatureSet is linked to {'child': XsdElement(ref='Signature', occurs=[1, None])}
+2026-12-23T10:58:49.487285+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.487295+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.487305+00:00 --> XsdComplexType
+2026-12-23T10:58:49.487307+00:00 --> Sample
+2026-12-23T10:58:49.487311+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.487312+00:00 Sample is linked to {}
+2026-12-23T10:58:49.496215+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.496224+00:00 Sample is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.504941+00:00 Sample is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:49.513915+00:00 Sample is linked to {'attribute': XsdAttribute(name='sampleID')}
+2026-12-23T10:58:49.522295+00:00 Sample is linked to {'attribute': XsdAttribute(name='barcode')}
+2026-12-23T10:58:49.531208+00:00 Sample is linked to {'attribute': XsdAttribute(name='comment')}
+2026-12-23T10:58:49.539706+00:00 Sample is linked to {'attribute': XsdAttribute(name='derived')}
+2026-12-23T10:58:49.549090+00:00 Sample is linked to {'attribute': XsdAttribute(name='containerType')}
+2026-12-23T10:58:49.558082+00:00 Sample is linked to {'attribute': XsdAttribute(name='containerID')}
+2026-12-23T10:58:49.567052+00:00 Sample is linked to {'attribute': XsdAttribute(name='locationInContainer')}
+2026-12-23T10:58:49.575639+00:00 Sample is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:49.584510+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.584584+00:00 Sample is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.592966+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.592972+00:00 Sample is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:49.601987+00:00 Sample is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:49.610231+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.610241+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.610252+00:00 --> XsdComplexType
+2026-12-23T10:58:49.610254+00:00 --> ExperimentStep
+2026-12-23T10:58:49.610256+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.610258+00:00 ExperimentStep is linked to {}
+2026-12-23T10:58:49.650566+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.650582+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.659100+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:49.668079+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='experimentStepID')}
+2026-12-23T10:58:49.676480+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='templateUsed')}
+2026-12-23T10:58:49.685639+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='comment')}
+2026-12-23T10:58:49.694095+00:00 ExperimentStep is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:49.703156+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.703181+00:00 ExperimentStep is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.711541+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.711547+00:00 ExperimentStep is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:49.720332+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Technique', occurs=[0, 1])}
+2026-12-23T10:58:49.728710+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Infrastructure', occurs=[0, 1])}
+2026-12-23T10:58:49.737734+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Method', occurs=[0, 1])}
+2026-12-23T10:58:49.746074+00:00 ExperimentStep is linked to {'child': XsdElement(ref='Result', occurs=[0, None])}
+2026-12-23T10:58:49.755177+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.755189+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.755202+00:00 --> XsdComplexType
+2026-12-23T10:58:49.755204+00:00 --> Template
+2026-12-23T10:58:49.755207+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.755209+00:00 Template is linked to {}
+2026-12-23T10:58:49.763768+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.763782+00:00 Template is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.772868+00:00 Template is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:49.781428+00:00 Template is linked to {'attribute': XsdAttribute(name='templateID')}
+2026-12-23T10:58:49.790360+00:00 Template is linked to {'attribute': XsdAttribute(name='sourceDataLocation')}
+2026-12-23T10:58:49.798860+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.798888+00:00 Template is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.807871+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.807878+00:00 Template is linked to {'child': XsdElement(ref='TagSet', occurs=[0, 1])}
+2026-12-23T10:58:49.816347+00:00 Template is linked to {'child': XsdElement(ref='Technique', occurs=[0, 1])}
+2026-12-23T10:58:49.825515+00:00 Template is linked to {'child': XsdElement(ref='Infrastructure', occurs=[0, 1])}
+2026-12-23T10:58:49.833937+00:00 Template is linked to {'child': XsdElement(ref='Method', occurs=[0, 1])}
+2026-12-23T10:58:49.874491+00:00 Template is linked to {'child': XsdElement(ref='Result', occurs=[0, None])}
+2026-12-23T10:58:49.883165+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.883180+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.883192+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:49.883194+00:00 --> Timestamp
+2026-12-23T10:58:49.883197+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:49.883199+00:00 Timestamp is linked to {}
+2026-12-23T10:58:49.892230+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:49.892252+00:00 Timestamp is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:49.900897+00:00 --> XsdComplexType
+2026-12-23T10:58:49.900903+00:00 --> Method
+2026-12-23T10:58:49.900907+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.900909+00:00 Method is linked to {}
+2026-12-23T10:58:49.909791+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.909798+00:00 Method is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.918228+00:00 Method is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:49.927210+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.927231+00:00 Method is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.935750+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.935765+00:00 Method is linked to {'child': XsdElement(ref='Author', occurs=[0, 1])}
+2026-12-23T10:58:49.944914+00:00 Method is linked to {'child': XsdElement(ref='Device', occurs=[0, 1])}
+2026-12-23T10:58:49.953309+00:00 Method is linked to {'child': XsdElement(ref='Software', occurs=[0, 1])}
+2026-12-23T10:58:49.962365+00:00 Method is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:49.970573+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:49.970585+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:49.970598+00:00 --> XsdComplexType
+2026-12-23T10:58:49.970600+00:00 --> Infrastructure
+2026-12-23T10:58:49.970603+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:49.970605+00:00 Infrastructure is linked to {}
+2026-12-23T10:58:49.979463+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:49.979471+00:00 Infrastructure is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:49.987869+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:49.987896+00:00 Infrastructure is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:49.996966+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:49.996974+00:00 Infrastructure is linked to {'child': XsdElement(ref='SampleReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:50.005506+00:00 Infrastructure is linked to {'child': XsdElement(ref='ParentDataPointReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:50.014385+00:00 Infrastructure is linked to {'child': XsdElement(ref='ExperimentDataReferenceSet', occurs=[0, 1])}
+2026-12-23T10:58:50.022991+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.023002+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:50.023005+00:00 Infrastructure is linked to {'child': XsdElement(ref='Timestamp', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:50.031922+00:00 --> XsdComplexType
+2026-12-23T10:58:50.031930+00:00 --> SampleReferenceSet
+2026-12-23T10:58:50.031934+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.031936+00:00 SampleReferenceSet is linked to {}
+2026-12-23T10:58:50.040319+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.040327+00:00 SampleReferenceSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.049107+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.049131+00:00 SampleReferenceSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.057710+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.057718+00:00 SampleReferenceSet is linked to {'child': XsdElement(ref='SampleReference', occurs=[0, None])}
+2026-12-23T10:58:50.066613+00:00 SampleReferenceSet is linked to {'child': XsdElement(ref='SampleInheritance', occurs=[0, None])}
+2026-12-23T10:58:50.108646+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.108664+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.108676+00:00 --> XsdComplexType
+2026-12-23T10:58:50.108678+00:00 --> Technique
+2026-12-23T10:58:50.108682+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.108684+00:00 Technique is linked to {}
+2026-12-23T10:58:50.117390+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.117402+00:00 Technique is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.125885+00:00 Technique is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:50.134850+00:00 Technique is linked to {'attribute': XsdAttribute(name='uri')}
+2026-12-23T10:58:50.143282+00:00 Technique is linked to {'attribute': XsdAttribute(name='sha256')}
+2026-12-23T10:58:50.152108+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.152134+00:00 Technique is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.160570+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.160578+00:00 Technique is linked to {'child': XsdElement(ref='Extension', occurs=[0, None])}
+2026-12-23T10:58:50.169323+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.169334+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.169345+00:00 --> XsdComplexType
+2026-12-23T10:58:50.169348+00:00 --> Extension
+2026-12-23T10:58:50.169351+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.169352+00:00 Extension is linked to {}
+2026-12-23T10:58:50.177512+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.177519+00:00 Extension is linked to {'attribute': XsdAttribute(name='uri')}
+2026-12-23T10:58:50.186417+00:00 Extension is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:50.194836+00:00 Extension is linked to {'attribute': XsdAttribute(name='sha256')}
+2026-12-23T10:58:50.203981+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.204010+00:00 Extension is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.212456+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.212466+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.212471+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.212482+00:00 --> XsdComplexType
+2026-12-23T10:58:50.212484+00:00 --> ParentDataPointReferenceSet
+2026-12-23T10:58:50.212487+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.212489+00:00 ParentDataPointReferenceSet is linked to {}
+2026-12-23T10:58:50.221394+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.221405+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.221421+00:00 ParentDataPointReferenceSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.229801+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.229807+00:00 ParentDataPointReferenceSet is linked to {'child': XsdElement(ref='ParentDataPointReference', occurs=[1, None])}
+2026-12-23T10:58:50.238511+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.238522+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.238533+00:00 --> XsdComplexType
+2026-12-23T10:58:50.238535+00:00 --> ParentDataPointReference
+2026-12-23T10:58:50.238538+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.238539+00:00 ParentDataPointReference is linked to {}
+2026-12-23T10:58:50.247054+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.247061+00:00 ParentDataPointReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.256061+00:00 ParentDataPointReference is linked to {'attribute': XsdAttribute(name='seriesID')}
+2026-12-23T10:58:50.264586+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.264610+00:00 ParentDataPointReference is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.273637+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.273646+00:00 ParentDataPointReference is linked to {'child': XsdElement(ref='StartValue', occurs=[1, 1])}
+2026-12-23T10:58:50.281937+00:00 ParentDataPointReference is linked to {'child': XsdElement(ref='EndValue', occurs=[0, 1])}
+2026-12-23T10:58:50.321362+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.321380+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.321392+00:00 --> XsdComplexType
+2026-12-23T10:58:50.321394+00:00 --> SampleReference
+2026-12-23T10:58:50.321397+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.321399+00:00 SampleReference is linked to {}
+2026-12-23T10:58:50.330119+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.330128+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.339350+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='sampleID')}
+2026-12-23T10:58:50.347951+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:50.357005+00:00 SampleReference is linked to {'attribute': XsdAttribute(name='samplePurpose')}
+2026-12-23T10:58:50.365576+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.365599+00:00 SampleReference is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.374731+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.374741+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.374745+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.374756+00:00 --> XsdComplexType
+2026-12-23T10:58:50.374758+00:00 --> SampleInheritance
+2026-12-23T10:58:50.374761+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.374762+00:00 SampleInheritance is linked to {}
+2026-12-23T10:58:50.383106+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.383115+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.392274+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:50.400732+00:00 SampleInheritance is linked to {'attribute': XsdAttribute(name='samplePurpose')}
+2026-12-23T10:58:50.409982+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.410005+00:00 SampleInheritance is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.418761+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.418776+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.418781+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.418792+00:00 --> XsdComplexType
+2026-12-23T10:58:50.418794+00:00 --> ExperimentDataReferenceSet
+2026-12-23T10:58:50.418797+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.418799+00:00 ExperimentDataReferenceSet is linked to {}
+2026-12-23T10:58:50.427867+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.427874+00:00 ExperimentDataReferenceSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.436517+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.436536+00:00 ExperimentDataReferenceSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.445512+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.445518+00:00 ExperimentDataReferenceSet is linked to {'child': XsdElement(ref='ExperimentDataReference', occurs=[0, None])}
+2026-12-23T10:58:50.454065+00:00 ExperimentDataReferenceSet is linked to {'child': XsdElement(ref='ExperimentDataBulkReference', occurs=[0, None])}
+2026-12-23T10:58:50.463155+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.463165+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.463177+00:00 --> XsdComplexType
+2026-12-23T10:58:50.463179+00:00 --> ExperimentDataReference
+2026-12-23T10:58:50.463182+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.463184+00:00 ExperimentDataReference is linked to {}
+2026-12-23T10:58:50.471726+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.471738+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.480892+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:50.489609+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='dataPurpose')}
+2026-12-23T10:58:50.498688+00:00 ExperimentDataReference is linked to {'attribute': XsdAttribute(name='experimentStepID')}
+2026-12-23T10:58:50.507084+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.507103+00:00 ExperimentDataReference is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.549753+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.549773+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.549778+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.549789+00:00 --> XsdComplexType
+2026-12-23T10:58:50.549791+00:00 --> ExperimentDataBulkReference
+2026-12-23T10:58:50.549794+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.549796+00:00 ExperimentDataBulkReference is linked to {}
+2026-12-23T10:58:50.558433+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.558441+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.567333+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='role')}
+2026-12-23T10:58:50.575826+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='dataPurpose')}
+2026-12-23T10:58:50.584933+00:00 ExperimentDataBulkReference is linked to {'attribute': XsdAttribute(name='experimentStepIDPrefix')}
+2026-12-23T10:58:50.593776+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.593798+00:00 ExperimentDataBulkReference is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.603195+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.603212+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.603216+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.603230+00:00 --> XsdComplexType
+2026-12-23T10:58:50.603232+00:00 --> Result
+2026-12-23T10:58:50.603237+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.603239+00:00 Result is linked to {}
+2026-12-23T10:58:50.612038+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.612051+00:00 Result is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.621210+00:00 Result is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:50.629749+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.629779+00:00 Result is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.638861+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.638869+00:00 Result is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, 1])}
+2026-12-23T10:58:50.647265+00:00 Result is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:50.656505+00:00 Result is linked to {'child': XsdElement(ref='ExperimentStepSet', occurs=[0, 1])}
+2026-12-23T10:58:50.664897+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.664911+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.664925+00:00 --> XsdComplexType
+2026-12-23T10:58:50.664927+00:00 --> SeriesSet
+2026-12-23T10:58:50.664930+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.664931+00:00 SeriesSet is linked to {}
+2026-12-23T10:58:50.674050+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.674061+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.682399+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:50.691367+00:00 SeriesSet is linked to {'attribute': XsdAttribute(name='length')}
+2026-12-23T10:58:50.699721+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.699744+00:00 SeriesSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.708683+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.708690+00:00 SeriesSet is linked to {'child': XsdElement(ref='Series', occurs=[1, None])}
+2026-12-23T10:58:50.717049+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.717063+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:50.717076+00:00 --> XsdComplexType
+2026-12-23T10:58:50.717078+00:00 --> Series
+2026-12-23T10:58:50.717081+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.717083+00:00 Series is linked to {}
+2026-12-23T10:58:50.726117+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.726125+00:00 Series is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:50.734498+00:00 Series is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:50.774957+00:00 Series is linked to {'attribute': XsdAttribute(name='dependency')}
+2026-12-23T10:58:50.783417+00:00 Series is linked to {'attribute': XsdAttribute(name='seriesID')}
+2026-12-23T10:58:50.792530+00:00 Series is linked to {'attribute': XsdAttribute(name='visible')}
+2026-12-23T10:58:50.801293+00:00 Series is linked to {'attribute': XsdAttribute(name='plotScale')}
+2026-12-23T10:58:50.810474+00:00 Series is linked to {'attribute': XsdAttribute(name='seriesType')}
+2026-12-23T10:58:50.819054+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.819079+00:00 Series is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.828139+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.828146+00:00 Series is linked to {'child': XsdElement(ref='IndividualValueSet', occurs=[1, None])}
+2026-12-23T10:58:50.836884+00:00 Series is linked to {'child': XsdElement(ref='EncodedValueSet', occurs=[1, None])}
+2026-12-23T10:58:50.846071+00:00 Series is linked to {'child': XsdElement(ref='AutoIncrementedValueSet', occurs=[1, None])}
+2026-12-23T10:58:50.854655+00:00 Series is linked to {'child': XsdElement(ref='Unit', occurs=[0, 1])}
+2026-12-23T10:58:50.863720+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.863731+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:50.863747+00:00 Matched with rule 9) complexType with choice -> subClassOf
+2026-12-23T10:58:50.863749+00:00 Series is linked to {'child': XsdElement(ref='IndividualValueSet', occurs=[1, None])}
+2026-12-23T10:58:50.872435+00:00 Series is linked to {'child': XsdElement(ref='EncodedValueSet', occurs=[1, None])}
+2026-12-23T10:58:50.881516+00:00 Series is linked to {'child': XsdElement(ref='AutoIncrementedValueSet', occurs=[1, None])}
+XsdElement
+2026-12-23T10:58:50.889855+00:00 --> XsdComplexType
+2026-12-23T10:58:50.889866+00:00 --> IndividualValueSet
+2026-12-23T10:58:50.889870+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:50.889873+00:00 IndividualValueSet is linked to {}
+2026-12-23T10:58:50.898821+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:50.898830+00:00 IndividualValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:50.907251+00:00 IndividualValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:50.916245+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:50.916270+00:00 IndividualValueSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:50.925077+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:50.925094+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:50.925101+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:50.925103+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:50.934285+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:50.943091+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:50.952175+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+2026-12-23T10:58:50.960637+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='S', occurs=[1, 1])}
+2026-12-23T10:58:51.002037+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='Boolean', occurs=[1, 1])}
+2026-12-23T10:58:51.010786+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='DateTime', occurs=[1, 1])}
+2026-12-23T10:58:51.019794+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='PNG', occurs=[1, 1])}
+2026-12-23T10:58:51.028569+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='EmbeddedXML', occurs=[1, 1])}
+2026-12-23T10:58:51.037572+00:00 IndividualValueSet is linked to {'child': XsdElement(ref='SVG', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:51.046285+00:00 --> XsdComplexType
+2026-12-23T10:58:51.046291+00:00 --> EncodedValueSet
+2026-12-23T10:58:51.046294+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.046297+00:00 EncodedValueSet is linked to {}
+2026-12-23T10:58:51.055770+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.055785+00:00 EncodedValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:51.064470+00:00 EncodedValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:51.074154+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.074179+00:00 EncodedValueSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.082937+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.082950+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.082954+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.082963+00:00 --> XsdComplexType
+2026-12-23T10:58:51.082965+00:00 --> StartValue
+2026-12-23T10:58:51.082968+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.082970+00:00 StartValue is linked to {}
+2026-12-23T10:58:51.092498+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.092508+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.092524+00:00 StartValue is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.102028+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.102042+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.102048+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:51.102050+00:00 StartValue is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:51.110812+00:00 StartValue is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:51.120272+00:00 StartValue is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:51.129138+00:00 StartValue is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:51.138842+00:00 --> XsdComplexType
+2026-12-23T10:58:51.138856+00:00 --> EndValue
+2026-12-23T10:58:51.138860+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.138863+00:00 EndValue is linked to {}
+2026-12-23T10:58:51.147652+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.147674+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.147707+00:00 EndValue is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.156852+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.156865+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.156871+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:51.156873+00:00 EndValue is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:51.165342+00:00 EndValue is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:51.174257+00:00 EndValue is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:51.182688+00:00 EndValue is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:51.223688+00:00 --> XsdComplexType
+2026-12-23T10:58:51.223702+00:00 --> Increment
+2026-12-23T10:58:51.223706+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.223708+00:00 Increment is linked to {}
+2026-12-23T10:58:51.232065+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.232075+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.232091+00:00 Increment is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.241115+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.241126+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.241131+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:51.241133+00:00 Increment is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:51.249784+00:00 Increment is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:51.259092+00:00 Increment is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:51.268093+00:00 Increment is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:51.277606+00:00 --> XsdComplexType
+2026-12-23T10:58:51.277613+00:00 --> AutoIncrementedValueSet
+2026-12-23T10:58:51.277617+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.277619+00:00 AutoIncrementedValueSet is linked to {}
+2026-12-23T10:58:51.286538+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.286554+00:00 AutoIncrementedValueSet is linked to {'attribute': XsdAttribute(name='startIndex')}
+2026-12-23T10:58:51.295672+00:00 AutoIncrementedValueSet is linked to {'attribute': XsdAttribute(name='endIndex')}
+2026-12-23T10:58:51.304075+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.304099+00:00 AutoIncrementedValueSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.313092+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.313099+00:00 AutoIncrementedValueSet is linked to {'child': XsdElement(ref='StartValue', occurs=[1, 1])}
+2026-12-23T10:58:51.321718+00:00 AutoIncrementedValueSet is linked to {'child': XsdElement(ref='Increment', occurs=[1, 1])}
+2026-12-23T10:58:51.331155+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.331171+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.331184+00:00 --> XsdComplexType
+2026-12-23T10:58:51.331186+00:00 --> Unit
+2026-12-23T10:58:51.331190+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.331192+00:00 Unit is linked to {}
+2026-12-23T10:58:51.339503+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.339512+00:00 Unit is linked to {'attribute': XsdAttribute(name='label')}
+2026-12-23T10:58:51.348671+00:00 Unit is linked to {'attribute': XsdAttribute(name='quantity')}
+2026-12-23T10:58:51.357362+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.357384+00:00 Unit is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.366527+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.366534+00:00 Unit is linked to {'child': XsdElement(ref='SIUnit', occurs=[0, None])}
+2026-12-23T10:58:51.375068+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.375079+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.375091+00:00 --> XsdComplexType
+2026-12-23T10:58:51.375093+00:00 --> SIUnit
+2026-12-23T10:58:51.375096+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.375098+00:00 SIUnit is linked to {}
+2026-12-23T10:58:51.384069+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.384085+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='factor')}
+2026-12-23T10:58:51.393016+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='exponent')}
+2026-12-23T10:58:51.402653+00:00 SIUnit is linked to {'attribute': XsdAttribute(name='offset')}
+2026-12-23T10:58:51.411177+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.411203+00:00 SIUnit is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.452144+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.452161+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.452164+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.452175+00:00 --> XsdComplexType
+2026-12-23T10:58:51.452176+00:00 --> AuditTrailEntry
+2026-12-23T10:58:51.452180+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.452182+00:00 AuditTrailEntry is linked to {}
+2026-12-23T10:58:51.460662+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.460673+00:00 AuditTrailEntry is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:51.469686+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.469708+00:00 AuditTrailEntry is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.478502+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.478512+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Author', occurs=[1, 1])}
+2026-12-23T10:58:51.487746+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Software', occurs=[0, 1])}
+2026-12-23T10:58:51.496410+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Diff', occurs=[0, None])}
+2026-12-23T10:58:51.505302+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.505314+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:51.505316+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Timestamp', occurs=[1, 1])}
+2026-12-23T10:58:51.513879+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Action', occurs=[1, 1])}
+2026-12-23T10:58:51.522959+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Reason', occurs=[0, 1])}
+2026-12-23T10:58:51.531591+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Comment', occurs=[0, 1])}
+2026-12-23T10:58:51.540726+00:00 AuditTrailEntry is linked to {'child': XsdElement(ref='Reference', occurs=[0, None])}
+XsdElement
+2026-12-23T10:58:51.549443+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:51.549451+00:00 --> Action
+2026-12-23T10:58:51.549456+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:51.549459+00:00 Action is linked to {}
+2026-12-23T10:58:51.558550+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:51.558573+00:00 Action is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:51.567701+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:51.567708+00:00 --> Reason
+2026-12-23T10:58:51.567711+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:51.567713+00:00 Reason is linked to {}
+2026-12-23T10:58:51.576090+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:51.576115+00:00 Reason is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:51.585311+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:51.585319+00:00 --> Comment
+2026-12-23T10:58:51.585322+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:51.585325+00:00 Comment is linked to {}
+2026-12-23T10:58:51.593882+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:51.593907+00:00 Comment is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:51.603159+00:00 --> XsdComplexType
+2026-12-23T10:58:51.603168+00:00 --> Diff
+2026-12-23T10:58:51.603172+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.603174+00:00 Diff is linked to {}
+2026-12-23T10:58:51.611740+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.611752+00:00 Diff is linked to {'attribute': XsdAttribute(name='scope')}
+2026-12-23T10:58:51.620881+00:00 Diff is linked to {'attribute': XsdAttribute(name='changedItem')}
+2026-12-23T10:58:51.629464+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.629487+00:00 Diff is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.672280+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.672298+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.672303+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.672315+00:00 --> XsdAtomicBuiltin
+2026-12-23T10:58:51.672317+00:00 --> OldValue
+XsdElement
+2026-12-23T10:58:51.672324+00:00 --> XsdAtomicBuiltin
+2026-12-23T10:58:51.672325+00:00 --> NewValue
+XsdElement
+2026-12-23T10:58:51.672329+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:51.672330+00:00 --> Reference
+2026-12-23T10:58:51.672332+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:51.672334+00:00 Reference is linked to {}
+2026-12-23T10:58:51.681078+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:51.681107+00:00 Reference is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:51.690434+00:00 --> XsdComplexType
+2026-12-23T10:58:51.690441+00:00 --> Signature
+2026-12-23T10:58:51.690446+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.690448+00:00 Signature is linked to {}
+2026-12-23T10:58:51.698964+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.698972+00:00 Signature is linked to {'attribute': XsdAttribute(name='Id')}
+2026-12-23T10:58:51.708190+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.708219+00:00 Signature is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.717123+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.717131+00:00 Signature is linked to {'child': XsdElement(ref='ds:SignedInfo', occurs=[1, 1])}
+2026-12-23T10:58:51.726404+00:00 Signature is linked to {'child': XsdElement(ref='ds:SignatureValue', occurs=[1, 1])}
+2026-12-23T10:58:51.735741+00:00 Signature is linked to {'child': XsdElement(ref='ds:KeyInfo', occurs=[0, 1])}
+2026-12-23T10:58:51.745311+00:00 Signature is linked to {'child': XsdElement(ref='ds:Object', occurs=[0, None])}
+2026-12-23T10:58:51.754182+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.754194+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.754207+00:00 --> XsdComplexType
+2026-12-23T10:58:51.754208+00:00 --> Category
+2026-12-23T10:58:51.754211+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.754213+00:00 Category is linked to {}
+2026-12-23T10:58:51.763449+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.763457+00:00 Category is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:51.772155+00:00 Category is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:51.781653+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.781686+00:00 Category is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.790357+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.790364+00:00 Category is linked to {'child': XsdElement(ref='Parameter', occurs=[0, None])}
+2026-12-23T10:58:51.799719+00:00 Category is linked to {'child': XsdElement(ref='SeriesSet', occurs=[0, None])}
+2026-12-23T10:58:51.808289+00:00 Category is linked to {'child': XsdElement(ref='Category', occurs=[0, None])}
+2026-12-23T10:58:51.817691+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.817704+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:51.817717+00:00 --> XsdComplexType
+2026-12-23T10:58:51.817719+00:00 --> Parameter
+2026-12-23T10:58:51.817722+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:51.817724+00:00 Parameter is linked to {}
+2026-12-23T10:58:51.826280+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:51.826288+00:00 Parameter is linked to {'attribute': XsdAttribute(name='id')}
+2026-12-23T10:58:51.835313+00:00 Parameter is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:51.843841+00:00 Parameter is linked to {'attribute': XsdAttribute(name='parameterType')}
+2026-12-23T10:58:51.853117+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:51.853138+00:00 Parameter is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:51.861983+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:51.861995+00:00 Parameter is linked to {'child': XsdElement(ref='Unit', occurs=[0, 1])}
+2026-12-23T10:58:51.903421+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:51.903441+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:51.903444+00:00 Parameter is linked to {'child': XsdElement(ref='I', occurs=[1, 1])}
+2026-12-23T10:58:51.912059+00:00 Parameter is linked to {'child': XsdElement(ref='L', occurs=[1, 1])}
+2026-12-23T10:58:51.921306+00:00 Parameter is linked to {'child': XsdElement(ref='F', occurs=[1, 1])}
+2026-12-23T10:58:51.930724+00:00 Parameter is linked to {'child': XsdElement(ref='D', occurs=[1, 1])}
+2026-12-23T10:58:51.939503+00:00 Parameter is linked to {'child': XsdElement(ref='S', occurs=[1, 1])}
+2026-12-23T10:58:51.948751+00:00 Parameter is linked to {'child': XsdElement(ref='Boolean', occurs=[1, 1])}
+2026-12-23T10:58:51.957380+00:00 Parameter is linked to {'child': XsdElement(ref='DateTime', occurs=[1, 1])}
+2026-12-23T10:58:51.966462+00:00 Parameter is linked to {'child': XsdElement(ref='PNG', occurs=[1, 1])}
+2026-12-23T10:58:51.974958+00:00 Parameter is linked to {'child': XsdElement(ref='EmbeddedXML', occurs=[1, 1])}
+2026-12-23T10:58:51.984154+00:00 Parameter is linked to {'child': XsdElement(ref='SVG', occurs=[1, 1])}
+XsdElement
+2026-12-23T10:58:51.993033+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:51.993043+00:00 --> I
+2026-12-23T10:58:51.993046+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:51.993049+00:00 I is linked to {}
+2026-12-23T10:58:52.002282+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.002305+00:00 I is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.010964+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.010972+00:00 --> L
+2026-12-23T10:58:52.010976+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.010979+00:00 L is linked to {}
+2026-12-23T10:58:52.020065+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.020084+00:00 L is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.028698+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.028703+00:00 --> F
+2026-12-23T10:58:52.028707+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.028710+00:00 F is linked to {}
+2026-12-23T10:58:52.037856+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.037875+00:00 F is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.046532+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.046543+00:00 --> D
+2026-12-23T10:58:52.046548+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.046551+00:00 D is linked to {}
+2026-12-23T10:58:52.055732+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.055751+00:00 D is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.064395+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.064406+00:00 --> S
+2026-12-23T10:58:52.064410+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.064413+00:00 S is linked to {}
+2026-12-23T10:58:52.073668+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.073691+00:00 S is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.082512+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.082520+00:00 --> Boolean
+2026-12-23T10:58:52.082525+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.082527+00:00 Boolean is linked to {}
+2026-12-23T10:58:52.123121+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.123155+00:00 Boolean is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.132757+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.132768+00:00 --> DateTime
+2026-12-23T10:58:52.132775+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.132778+00:00 DateTime is linked to {}
+2026-12-23T10:58:52.142434+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.142461+00:00 DateTime is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.151196+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.151203+00:00 --> PNG
+2026-12-23T10:58:52.151207+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.151209+00:00 PNG is linked to {}
+2026-12-23T10:58:52.160361+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.160380+00:00 PNG is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.169073+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.169078+00:00 --> EmbeddedXML
+2026-12-23T10:58:52.169083+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.169085+00:00 EmbeddedXML is linked to {}
+2026-12-23T10:58:52.178831+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.178854+00:00 EmbeddedXML is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.188142+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.188148+00:00 --> SVG
+2026-12-23T10:58:52.188151+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.188153+00:00 SVG is linked to {}
+2026-12-23T10:58:52.198676+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.198708+00:00 SVG is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.208676+00:00 --> XsdComplexType
+2026-12-23T10:58:52.208689+00:00 --> TagSet
+2026-12-23T10:58:52.208693+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:52.208696+00:00 TagSet is linked to {}
+2026-12-23T10:58:52.217415+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:52.217424+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:52.217439+00:00 TagSet is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:52.226696+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:52.226702+00:00 TagSet is linked to {'child': XsdElement(ref='Tag', occurs=[0, None])}
+2026-12-23T10:58:52.235341+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:52.235351+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:52.235362+00:00 --> XsdComplexType
+2026-12-23T10:58:52.235364+00:00 --> Tag
+2026-12-23T10:58:52.235367+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:52.235369+00:00 Tag is linked to {}
+2026-12-23T10:58:52.244854+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:52.244867+00:00 Tag is linked to {'attribute': XsdAttribute(name='name')}
+2026-12-23T10:58:52.253549+00:00 Tag is linked to {'attribute': XsdAttribute(name='value')}
+2026-12-23T10:58:52.262713+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:52.262740+00:00 Tag is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:52.271574+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:52.271586+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:52.271590+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+XsdElement
+2026-12-23T10:58:52.271602+00:00 --> XsdComplexType
+2026-12-23T10:58:52.271604+00:00 --> Author
+2026-12-23T10:58:52.271607+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:52.271609+00:00 Author is linked to {}
+2026-12-23T10:58:52.280751+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:52.280762+00:00 Author is linked to {'attribute': XsdAttribute(name='userType')}
+2026-12-23T10:58:52.289493+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:52.289515+00:00 Author is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:52.298636+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:52.298649+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:52.298655+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:52.298657+00:00 Author is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:52.307264+00:00 Author is linked to {'child': XsdElement(ref='Affiliation', occurs=[0, 1])}
+2026-12-23T10:58:52.350770+00:00 Author is linked to {'child': XsdElement(ref='Role', occurs=[0, 1])}
+2026-12-23T10:58:52.359464+00:00 Author is linked to {'child': XsdElement(ref='Email', occurs=[0, 1])}
+2026-12-23T10:58:52.368414+00:00 Author is linked to {'child': XsdElement(ref='Phone', occurs=[0, 1])}
+2026-12-23T10:58:52.377220+00:00 Author is linked to {'child': XsdElement(ref='Location', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:52.386569+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.386576+00:00 --> Name
+2026-12-23T10:58:52.386580+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.386582+00:00 Name is linked to {}
+2026-12-23T10:58:52.395356+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.395379+00:00 Name is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.404819+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.404825+00:00 --> Affiliation
+2026-12-23T10:58:52.404829+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.404831+00:00 Affiliation is linked to {}
+2026-12-23T10:58:52.414021+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.414045+00:00 Affiliation is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.422854+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.422860+00:00 --> Role
+2026-12-23T10:58:52.422864+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.422866+00:00 Role is linked to {}
+2026-12-23T10:58:52.431994+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.432011+00:00 Role is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.440735+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.440742+00:00 --> Email
+2026-12-23T10:58:52.440746+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.440748+00:00 Email is linked to {}
+2026-12-23T10:58:52.450017+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.450035+00:00 Email is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.458982+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.458998+00:00 --> Phone
+2026-12-23T10:58:52.459003+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.459006+00:00 Phone is linked to {}
+2026-12-23T10:58:52.468407+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.468429+00:00 Phone is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.477230+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.477237+00:00 --> Location
+2026-12-23T10:58:52.477241+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.477243+00:00 Location is linked to {}
+2026-12-23T10:58:52.486438+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.486458+00:00 Location is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.495162+00:00 --> XsdComplexType
+2026-12-23T10:58:52.495168+00:00 --> Device
+2026-12-23T10:58:52.495171+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:52.495173+00:00 Device is linked to {}
+2026-12-23T10:58:52.504237+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:52.504245+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:52.504258+00:00 Device is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:52.512995+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:52.513009+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:52.513015+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:52.513017+00:00 Device is linked to {'child': XsdElement(ref='DeviceIdentifier', occurs=[0, 1])}
+2026-12-23T10:58:52.522209+00:00 Device is linked to {'child': XsdElement(ref='Manufacturer', occurs=[0, 1])}
+2026-12-23T10:58:52.530957+00:00 Device is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:52.572519+00:00 Device is linked to {'child': XsdElement(ref='FirmwareVersion', occurs=[0, 1])}
+2026-12-23T10:58:52.581524+00:00 Device is linked to {'child': XsdElement(ref='SerialNumber', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:52.590945+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.590956+00:00 --> DeviceIdentifier
+2026-12-23T10:58:52.590961+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.590964+00:00 DeviceIdentifier is linked to {}
+2026-12-23T10:58:52.600491+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.600524+00:00 DeviceIdentifier is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.609674+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.609685+00:00 --> Manufacturer
+2026-12-23T10:58:52.609689+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.609692+00:00 Manufacturer is linked to {}
+2026-12-23T10:58:52.618973+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.618994+00:00 Manufacturer is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.627840+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.627847+00:00 --> FirmwareVersion
+2026-12-23T10:58:52.627851+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.627853+00:00 FirmwareVersion is linked to {}
+2026-12-23T10:58:52.637061+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.637078+00:00 FirmwareVersion is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.645881+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.645889+00:00 --> SerialNumber
+2026-12-23T10:58:52.645893+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.645896+00:00 SerialNumber is linked to {}
+2026-12-23T10:58:52.654937+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.654955+00:00 SerialNumber is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.663714+00:00 --> XsdComplexType
+2026-12-23T10:58:52.663724+00:00 --> Software
+2026-12-23T10:58:52.663729+00:00 Matched with rule 1) complexType -> Class
+2026-12-23T10:58:52.663732+00:00 Software is linked to {}
+2026-12-23T10:58:52.672934+00:00 Matched with rule 3) attribute -> DatatypeProperty
+2026-12-23T10:58:52.672945+00:00 Matched with rule 5a) annotation (complexType) -> comment
+2026-12-23T10:58:52.672962+00:00 Software is linked to {'attribute': 'annotation'}
+2026-12-23T10:58:52.681931+00:00 Matched with rule 6) complexType and element ref -> ObjectProperty
+2026-12-23T10:58:52.681948+00:00 Matched with rule 7) complexType and simple element ref -> DatatypeProperty
+2026-12-23T10:58:52.681954+00:00 Matched with rule 8) complexType and atomicRestriction ref -> DataypeProperty
+2026-12-23T10:58:52.681956+00:00 Software is linked to {'child': XsdElement(ref='Manufacturer', occurs=[0, 1])}
+2026-12-23T10:58:52.691347+00:00 Software is linked to {'child': XsdElement(ref='Name', occurs=[1, 1])}
+2026-12-23T10:58:52.699953+00:00 Software is linked to {'child': XsdElement(ref='Version', occurs=[0, 1])}
+2026-12-23T10:58:52.709146+00:00 Software is linked to {'child': XsdElement(ref='OperatingSystem', occurs=[0, 1])}
+XsdElement
+2026-12-23T10:58:52.717790+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.717797+00:00 --> OperatingSystem
+2026-12-23T10:58:52.717802+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.717804+00:00 OperatingSystem is linked to {}
+2026-12-23T10:58:52.727075+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.727112+00:00 OperatingSystem is linked to {'attribute': 'annotation'}
+XsdElement
+2026-12-23T10:58:52.736865+00:00 --> XsdAtomicRestriction
+2026-12-23T10:58:52.736873+00:00 --> Version
+2026-12-23T10:58:52.736878+00:00 Matched with rule 2b) simpleType(Restriction) -> DatatypeProperty
+2026-12-23T10:58:52.736880+00:00 Version is linked to {}
+2026-12-23T10:58:52.745650+00:00 Matched with rule 5b.b) annotation (simpleType) -> comment
+2026-12-23T10:58:52.745675+00:00 Version is linked to {'attribute': 'annotation'}
+Coverage checklist generated containing 199 checks
+Coverage checks complete
