@@ -1,0 +1,6 @@
+Assigned manual user: GeorgeHannah
+Relationship http://www.example.org/anitology/onto#hasS updated to hasStringValue.
+Relationship http://www.example.org/anitology/onto#hasSignableItem updated to signedBy.
+Relationship http://www.example.org/anitology/onto#hasValueSet updated to hasValueSet.
+Relationship http://www.example.org/anitology/onto#hasF updated to hasFloatValue.
+Relationship http://www.example.org/anitology/onto#hasD updated to hasDoubleValue.

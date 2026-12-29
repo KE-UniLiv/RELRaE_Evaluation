@@ -1,0 +1,2 @@
+Assigned manual user: GeorgeHannah
+Relationship http://www.example.org/minimology/onto#hasSupport updated to hasSurfaceMaterial.
